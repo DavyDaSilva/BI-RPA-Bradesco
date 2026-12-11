@@ -1,4 +1,4 @@
-# 🤖 BI-RPA-Bradesco
+# BI-RPA-Bradesco
 
 > **This is a project based on a real business problem from Safe Care, a company I was part of.**
 
@@ -104,7 +104,7 @@ A mesma lógica pode ser expandida para Amil, Bradesco ZenKlub, SulAmérica, Bra
 
 Power BI Desktop · Power Query (M) · DAX · RPA
 
-## ⚙️ Destaques técnicos
+## Destaques técnicos
 
 O Power Query lê automaticamente o arquivo `.xlsx` mais recente da pasta de rede (caminho UNC), ignora arquivos temporários (`~$`), substitui vazios por "não" e transforma as colunas `SN`, `PC` e `EX` em linhas (`Documento` / `Disponibilidade`). Medidas DAX calculam total de clientes, concluídos, pendentes e percentuais, considerando 3 documentos por cliente.
 
